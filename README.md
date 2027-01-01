@@ -11,7 +11,7 @@
 
 ## 🛡️ Sobre mim
 
-- **Desenvolvedor backend** em um sistema financeiro
+- **Desenvolvedor backend**
 - Foco em **SOC** e **segurança de aplicações**
 - Experiência com **suporte de TI, redes e Windows**
 - Apresentei um **minicurso de cibersegurança** na Faculdade Católica da Paraíba
