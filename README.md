@@ -1,40 +1,35 @@
-<img src="assets/banner.svg" width="100%" alt="Diogenes" />
+<p align="center">
+  <img src="assets/intro.svg" width="680" alt="Segurança da Informação. SOC e segurança de aplicações. Redes, Linux e Windows." />
+</p>
 
-# Construo sistemas e testo o que eles deixam escapar
+<p align="center">
+  <a href="https://www.linkedin.com/in/diogenesmedeirosy/"><img src="assets/linkedin.svg" height="42" alt="LinkedIn" /></a>
+  <a href="https://ctf.hackthebox.com/user/profile/819115"><img src="assets/hackthebox.svg" height="42" alt="Hack The Box" /></a>
+  <a href="https://tryhackme.com/p/zyz814"><img src="assets/tryhackme.svg" height="42" alt="TryHackMe" /></a>
+  <a href="https://discord.com/users/562758552456921110"><img src="assets/discord.svg" height="42" alt="Discord" /></a>
+</p>
 
-Sou Diogenes Medeiros, desenvolvedor em um sistema financeiro e estudante de Ciência da Computação. Meu foco é segurança da informação: SOC e segurança de aplicações. Também trabalhei com suporte de TI, redes e Windows.
+## 🛡️ Sobre mim
 
-<a href="https://www.linkedin.com/in/diogenesmedeirosy/"><img src="assets/linkedin.svg" height="40" alt="LinkedIn" /></a> <a href="https://ctf.hackthebox.com/user/profile/819115"><img src="assets/hackthebox.svg" height="40" alt="Hack The Box" /></a> <a href="https://tryhackme.com/p/zyz814"><img src="assets/tryhackme.svg" height="40" alt="TryHackMe" /></a> <a href="https://discord.com/users/562758552456921110"><img src="assets/discord.svg" height="40" alt="Discord" /></a>
+- Desenvolvedor em um **sistema financeiro**, com foco em **SOC** e **segurança de aplicações**
+- Experiência com **suporte de TI, redes e Windows**
+- Apresentei um **minicurso de cibersegurança** na Faculdade Católica da Paraíba
+- Pratico no **Hack The Box** e no **TryHackMe**
+- Curso **Ciência da Computação**
 
-## Supabase Toolkit
+## 🧰 Ferramentas
 
-Todo app com Supabase entrega uma chave pública ao navegador. Esta ferramenta em Python mostra o que um desconhecido consegue fazer com ela.
+**Segurança:** Wazuh, Nmap, firewall e OWASP Top 10
 
-<a href="https://github.com/diogenesmedeiros/supabase_toolkit"><img src="assets/matriz.svg" width="100%" alt="Exemplo de matriz de permissões: para cada tabela, o que a chave anon consegue ler, inserir, alterar e apagar" /></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,debian,kali,windows,docker,aws,gcp,githubactions&theme=dark" alt="Linux, Debian, Kali, Windows, Docker, AWS, GCP e GitHub Actions" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,spring,php,laravel,ts,nodejs,postgres,mysql,redis&theme=dark" alt="Python, Java, Spring, PHP, Laravel, TypeScript, Node.js, PostgreSQL, MySQL e Redis" />
+</p>
 
-<sub>Exemplo ilustrativo, com tabelas fictícias.</sub>
+## 📊 Atividade
 
-**Como testar a escrita sem gravar dados?** A ferramenta envia um valor que o Postgres não consegue converter e lê o código do erro:
-
-| Resposta do banco | O que significa |
-|:--|:--|
-| `42501` | A política de acesso barrou. A tabela está protegida. |
-| `22P02` | O erro foi só no valor. A autorização passou, e a tabela está vulnerável. |
-
-Ela também audita Auth, Storage, Realtime, Edge Functions e GraphQL, e exporta os achados por severidade.
-
-**[Ver o código e a documentação](https://github.com/diogenesmedeiros/supabase_toolkit)**
-
-## Com o que trabalho
-
-| Área | O que uso |
-|:--|:--|
-| **Segurança** | Wazuh, Nmap, firewall, OWASP Top 10, controle de acesso e sessões |
-| **Infraestrutura** | Redes, Linux, Windows, Docker, AWS, GCP, GitHub Actions |
-| **Desenvolvimento** | Python, Java com Spring Boot, PHP com Laravel, TypeScript, Node.js |
-| **Dados** | PostgreSQL, MySQL, Redis |
-
-## Também fiz
-
-- **Minicurso de cibersegurança**, apresentado na Faculdade Católica da Paraíba.
-- **[CineSertão](https://github.com/diogenesmedeiros/cineSertao)**, sistema de cinema em Python e Flask, com área do cliente e do administrador.
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=diogenesmedeiros&bg_color=0D1117&color=C9D1D9&line=00C98B&point=E6EDF3&area=true&area_color=00C98B&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" width="100%" alt="Gráfico de contribuições nos últimos 31 dias" />
+</p>
