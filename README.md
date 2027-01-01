@@ -11,7 +11,8 @@
 
 ## 🛡️ Sobre mim
 
-- Desenvolvedor em um **sistema financeiro**, com foco em **SOC** e **segurança de aplicações**
+- **Desenvolvedor backend** em um sistema financeiro
+- Foco em **SOC** e **segurança de aplicações**
 - Experiência com **suporte de TI, redes e Windows**
 - Apresentei um **minicurso de cibersegurança** na Faculdade Católica da Paraíba
 - Pratico no **Hack The Box** e no **TryHackMe**
