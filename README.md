@@ -9,7 +9,7 @@
   <a href="https://discord.com/users/562758552456921110"><img src="assets/discord.svg" height="42" alt="Discord" /></a>
 </p>
 
-## 🛡️ Sobre mim
+## Sobre mim
 
 - **Desenvolvedor backend**
 - Foco em **SOC** e **segurança de aplicações**
@@ -18,7 +18,7 @@
 - Pratico no **Hack The Box** e no **TryHackMe**
 - Curso **Ciência da Computação**
 
-## 🧰 Ferramentas
+## Ferramentas
 
 **Segurança:** Wazuh, Nmap, firewall e OWASP Top 10
 
@@ -29,7 +29,7 @@
   <img src="https://skillicons.dev/icons?i=py,java,spring,php,laravel,ts,nodejs,postgres,mysql,redis&theme=dark" alt="Python, Java, Spring, PHP, Laravel, TypeScript, Node.js, PostgreSQL, MySQL e Redis" />
 </p>
 
-## 📊 Atividade
+## Atividade
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=diogenesmedeiros&bg_color=0D1117&color=C9D1D9&line=00C98B&point=E6EDF3&area=true&area_color=00C98B&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" width="100%" alt="Gráfico de contribuições nos últimos 31 dias" />
